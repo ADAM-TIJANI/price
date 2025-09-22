@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgba(210, 243, 243, 0.911);
+}
+.container {
+    background-color: rgb(253, 254, 252);
+    color: rgb(10, 8, 8);
+    width: 50%;
+    height: 65vh;
+    align-items: center;
+
+}
+.content {
+    padding: 20px;
+    text-align: left;
+}
+#head1 {
+    text-decoration-color: rgba(8, 125, 125, 0.899);
+    color: rgb(1, 164, 164);
+}
+
+.color{
+    color: rgba(2, 226, 2, 0.962);
+}
+.sentence{
+    color: gray
+
+}
+
+.price {
+    background-color: rgba(1, 163, 165, 0.863);
+    color: rgb(253, 254, 252);
+    width: 50%;
+    height: 38vh;
+    align-items: left;;
+
+}
+.price1{
+    padding: 20px;
+    align-items: left;
+    margin-left: 24px;
+    margin-bottom: -40px;
+}
+/* .right{
+    display: flex;
+    margin-left: 60px;
+    margin-top: -48px;
+    color: gray
+} */
+
+
+.button {
+    background-color: rgba(72, 253, 35, 0.951);
+    color: white; 
+    width: 75%;
+    height: 6vh;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: normal;
+    border: none;
+    box-shadow: inset;
+}
+.button:hover{
+    background-color: gray;
+}
+.information{
+    background-color: rgba(13, 182, 198, 0.758);
+    margin-left: 366px;
+    margin-top: -285px;
+    padding: 20px;
+    color: rgb(99, 94, 94);
+    width: 45%;
+    height: 33vh;
+    align-items: center;
+    text-align: left;
+}
+
+.main{
+    color: white;
+    margin-top: -15px;
+}
+.master{
+    color: rgb(224, 220, 220);
+    font-size: 14px;
+}
+.span{
+    font-size: larger;
+    color: aliceblue;
+}
+
+
+
+
